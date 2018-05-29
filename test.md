@@ -1,13 +1,6 @@
-<!-- HTML for static distribution bundle build -->
-<!DOCTYPE html>
+
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>XDAEX API</title>
-  <link rel="stylesheet" type="text/css" href="webjars/springfox-swagger-ui/springfox.css?v=2.8.0-SNAPSHOT" >
-  <link rel="stylesheet" type="text/css" href="webjars/springfox-swagger-ui/swagger-ui.css?v=2.8.0-SNAPSHOT" >
-  <link rel="stylesheet" type="text/css" href="webjars/springfox-swagger-ui/footer.css?v=2.8.0-SNAPSHOT" >
-  <style>
+<style>
     html
     {
       box-sizing: border-box;
@@ -29,7 +22,7 @@
       padding: 5px 0;
     }
   </style>
-</head>
+
 
 <body>
 
