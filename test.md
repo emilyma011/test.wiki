@@ -1,28 +1,5 @@
 
 <html lang="en">
-<style>
-    html
-    {
-      box-sizing: border-box;
-    }
-    *,
-    *:before,
-    *:after
-    {
-      box-sizing: inherit;
-    }
-
-    body {
-      margin:0;
-      background: #fafafa;
-    }
-    /*added by john 2-22*/
-    .insertDom h4{
-      border-bottom: 1px solid rgb(230, 182, 182);
-      padding: 5px 0;
-    }
-  </style>
-
 
 <body>
 
